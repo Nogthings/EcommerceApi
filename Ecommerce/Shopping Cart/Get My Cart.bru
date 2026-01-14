@@ -1,0 +1,20 @@
+meta {
+  name: Get My Cart
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{URL}}/cart
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{TOKEN}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,26 @@
+meta {
+  name: Update Category
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{URL}}/categories/1
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{TOKEN}}
+}
+
+body:json {
+  {
+    "name": "Electronics and Phones"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

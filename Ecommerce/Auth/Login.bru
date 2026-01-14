@@ -1,0 +1,20 @@
+meta {
+  name: Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{URL}}/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {"email": "admin@example.com", "password": "adminP@ss123!"}
+}
+
+script:post-response {
+  // Esto guarda el token en una variable automáticamente
+  bru.setEnvVar("TOKEN", res.body.token);
+}

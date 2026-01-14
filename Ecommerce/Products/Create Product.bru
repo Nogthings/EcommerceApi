@@ -1,0 +1,27 @@
+meta {
+  name: Create Product
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{URL}}/products
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{TOKEN}}
+}
+
+body:json {
+  {
+    "name": "Monitor Gamer 27",
+    "description": "Monitor 144hz 1ms",
+    "price": 299.99,
+    "stock": 50,
+    "sku": "MON-GAMER-27-001",
+    "imageUrl": "https://placehold.co/600x400",
+    "categoryId": 1
+  }
+}

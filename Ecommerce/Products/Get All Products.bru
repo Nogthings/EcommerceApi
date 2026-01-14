@@ -1,0 +1,17 @@
+meta {
+  name: Get All Products
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{URL}}/products?pageNumber=1&pageSize=2&search=
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pageNumber: 1
+  pageSize: 2
+  search: 
+}

@@ -1,0 +1,27 @@
+meta {
+  name: Update Product
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{URL}}/products/1
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{TOKEN}}
+}
+
+body:json {
+  {
+    "name": "Monitor Gamer 27 - Oferta",
+    "description": "Monitor 144hz IPS",
+    "price": 250.00,
+    "stock": 45,
+    "sku": "MON-GAMER-27-001",
+    "imageUrl": "https://placehold.co/600x400/png",
+    "categoryId": 1
+  }
+}
